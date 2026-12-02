@@ -1,8 +1,8 @@
 {
     "Algiers": {
-        "temperature_celsius": 15.2,
-        "pressure_hpa": 1026.5,
-        "precipitation_mm": 1750.0,
+        "temperature_celsius": 15.1,
+        "pressure_hpa": 1028.1,
+        "precipitation_mm": 250.0,
         "snow_mm": 0.0,
         "wind_speed_kmh": 0.0,
         "thunder_risk": "LOW",
@@ -10,9 +10,9 @@
         "condition": "Rain"
     },
     "Oran": {
-        "temperature_celsius": 17.9,
-        "pressure_hpa": 1027.7,
-        "precipitation_mm": 31.2,
+        "temperature_celsius": 18.8,
+        "pressure_hpa": 1015.7,
+        "precipitation_mm": 468.8,
         "snow_mm": 0.0,
         "wind_speed_kmh": 0.0,
         "thunder_risk": "LOW",
@@ -20,9 +20,9 @@
         "condition": "Rain"
     },
     "Constantine": {
-        "temperature_celsius": 10.7,
-        "pressure_hpa": 1026.6,
-        "precipitation_mm": 1125.0,
+        "temperature_celsius": 9.6,
+        "pressure_hpa": 1028.8,
+        "precipitation_mm": 2531.2,
         "snow_mm": 0.0,
         "wind_speed_kmh": 0.0,
         "thunder_risk": "LOW",
@@ -30,9 +30,9 @@
         "condition": "Rain"
     },
     "Annaba": {
-        "temperature_celsius": 14.7,
-        "pressure_hpa": 1025.2,
-        "precipitation_mm": 7656.2,
+        "temperature_celsius": 14.6,
+        "pressure_hpa": 1028.4,
+        "precipitation_mm": 5406.2,
         "snow_mm": 0.0,
         "wind_speed_kmh": 0.0,
         "thunder_risk": "LOW",
@@ -40,8 +40,8 @@
         "condition": "Rain"
     },
     "Tlemcen": {
-        "temperature_celsius": 17.7,
-        "pressure_hpa": 1028.3,
+        "temperature_celsius": 19.1,
+        "pressure_hpa": 1017.6,
         "precipitation_mm": 218.8,
         "snow_mm": 0.0,
         "wind_speed_kmh": 0.0,
@@ -50,18 +50,18 @@
         "condition": "Rain"
     },
     "Biskra": {
-        "temperature_celsius": 15.9,
-        "pressure_hpa": 1024.5,
-        "precipitation_mm": 0.0,
+        "temperature_celsius": 16.1,
+        "pressure_hpa": 1026.3,
+        "precipitation_mm": 156.2,
         "snow_mm": 0.0,
         "wind_speed_kmh": 0.0,
         "thunder_risk": "LOW",
         "dust_risk": "LOW",
-        "condition": "Clouds"
+        "condition": "Rain"
     },
     "Ouargla": {
-        "temperature_celsius": 13.7,
-        "pressure_hpa": 1024.9,
+        "temperature_celsius": 14.8,
+        "pressure_hpa": 1025.7,
         "precipitation_mm": 0.0,
         "snow_mm": 0.0,
         "wind_speed_kmh": 0.0,
@@ -70,8 +70,8 @@
         "condition": "Clouds"
     },
     "Tamanrasset": {
-        "temperature_celsius": 19.9,
-        "pressure_hpa": 1017.9,
+        "temperature_celsius": 18.6,
+        "pressure_hpa": 1019.5,
         "precipitation_mm": 0.0,
         "snow_mm": 0.0,
         "wind_speed_kmh": 0.0,
@@ -80,9 +80,9 @@
         "condition": "Clouds"
     },
     "Bejaia": {
-        "temperature_celsius": 13.9,
-        "pressure_hpa": 1026.9,
-        "precipitation_mm": 3593.8,
+        "temperature_celsius": 13.6,
+        "pressure_hpa": 1028.7,
+        "precipitation_mm": 4593.8,
         "snow_mm": 0.0,
         "wind_speed_kmh": 0.0,
         "thunder_risk": "LOW",
@@ -90,9 +90,9 @@
         "condition": "Rain"
     },
     "El Milia": {
-        "temperature_celsius": 10.9,
-        "pressure_hpa": 1026.7,
-        "precipitation_mm": 5156.2,
+        "temperature_celsius": 10.6,
+        "pressure_hpa": 1028.9,
+        "precipitation_mm": 8437.5,
         "snow_mm": 0.0,
         "wind_speed_kmh": 0.0,
         "thunder_risk": "LOW",
